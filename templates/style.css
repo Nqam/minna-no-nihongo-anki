@@ -1,0 +1,223 @@
+/* Minna no Nihongo RU — AnkiDroid Light & Dark Theme */
+
+.card {
+  font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Droid Sans Japanese", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 20px;
+  line-height: 1.5;
+  text-align: center;
+  color: #000000;
+  background-color: #ffffff;
+  margin: 0;
+  padding: 16px 14px 28px 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.card-root,
+.answer-section {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.lesson-badge {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #000000;
+  background-color: #f5f5f5;
+  border: 1px solid #cccccc;
+  border-radius: 999px;
+  padding: 3px 12px;
+}
+
+.furigana-btn {
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  color: #000000;
+  background-color: #f5f5f5;
+  border: 1px solid #cccccc;
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+
+.word-section {
+  margin: 10px 0 18px 0;
+}
+
+.word {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.8;
+  color: #000000;
+  word-break: break-word;
+}
+
+.sentence-box,
+.translation-box {
+  background-color: #f5f5f5;
+  border: 1px solid #cccccc;
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin: 12px 0;
+}
+
+.sentence {
+  font-size: 22px;
+  line-height: 2.0;
+  color: #000000;
+  word-break: break-word;
+}
+
+.audio-box {
+  margin: 14px 0 6px 0;
+}
+
+hr#answer {
+  border: none;
+  border-top: 1px solid #cccccc;
+  margin: 18px auto;
+  max-width: 640px;
+}
+
+.meaning {
+  font-size: 24px;
+  font-weight: 700;
+  color: #000000;
+  margin: 10px 0 6px 0;
+}
+
+.reading {
+  font-size: 17px;
+  color: #000000;
+  margin-bottom: 12px;
+}
+
+.translation {
+  font-size: 18px;
+  line-height: 1.5;
+  color: #000000;
+}
+
+.notes {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #000000;
+  background-color: #f5f5f5;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  padding: 6px 12px;
+}
+
+/* Furigana (<ruby> / <rt>) */
+ruby {
+  ruby-align: center;
+}
+
+rt {
+  font-size: 0.48em;
+  font-weight: 400;
+  line-height: 1.1;
+  color: #000000;
+  user-select: none;
+}
+
+.card.hide-furigana rt {
+  visibility: hidden;
+}
+
+/* =========================================================
+   Dark Theme (AnkiDroid .night_mode / Anki .nightMode)
+   Strict white fonts (#ffffff) on dark background (#121212)
+   ========================================================= */
+.card.nightMode,
+.card.night_mode,
+.nightMode .card,
+.night_mode .card,
+body.nightMode,
+body.night_mode {
+  background-color: #121212 !important;
+  color: #ffffff !important;
+}
+
+.card.nightMode .word,
+.card.night_mode .word,
+.nightMode .word,
+.night_mode .word,
+.card.nightMode .sentence,
+.card.night_mode .sentence,
+.nightMode .sentence,
+.night_mode .sentence,
+.card.nightMode .meaning,
+.card.night_mode .meaning,
+.nightMode .meaning,
+.night_mode .meaning,
+.card.nightMode .reading,
+.card.night_mode .reading,
+.nightMode .reading,
+.night_mode .reading,
+.card.nightMode .translation,
+.card.night_mode .translation,
+.nightMode .translation,
+.night_mode .translation,
+.card.nightMode .notes,
+.card.night_mode .notes,
+.nightMode .notes,
+.night_mode .notes,
+.card.nightMode .lesson-badge,
+.card.night_mode .lesson-badge,
+.nightMode .lesson-badge,
+.night_mode .lesson-badge,
+.card.nightMode .furigana-btn,
+.card.night_mode .furigana-btn,
+.nightMode .furigana-btn,
+.night_mode .furigana-btn,
+.card.nightMode ruby,
+.card.night_mode ruby,
+.nightMode ruby,
+.night_mode ruby,
+.card.nightMode rt,
+.card.night_mode rt,
+.nightMode rt,
+.night_mode rt {
+  color: #ffffff !important;
+}
+
+.card.nightMode .sentence-box,
+.card.night_mode .sentence-box,
+.nightMode .sentence-box,
+.night_mode .sentence-box,
+.card.nightMode .translation-box,
+.card.night_mode .translation-box,
+.nightMode .translation-box,
+.night_mode .translation-box,
+.card.nightMode .lesson-badge,
+.card.night_mode .lesson-badge,
+.nightMode .lesson-badge,
+.night_mode .lesson-badge,
+.card.nightMode .furigana-btn,
+.card.night_mode .furigana-btn,
+.nightMode .furigana-btn,
+.night_mode .furigana-btn,
+.card.nightMode .notes,
+.card.night_mode .notes,
+.nightMode .notes,
+.night_mode .notes {
+  background-color: #1e1e1e !important;
+  border-color: #3a3a3a !important;
+}
+
+.card.nightMode hr#answer,
+.card.night_mode hr#answer,
+.nightMode hr#answer,
+.night_mode hr#answer {
+  border-top-color: #3a3a3a !important;
+}

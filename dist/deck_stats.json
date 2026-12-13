@@ -1,0 +1,173 @@
+{
+  "total_lessons": 33,
+  "total_words": 1445,
+  "total_audio": 1445,
+  "apkg_bytes": 31155722,
+  "lessons": [
+    {
+      "lesson": 1,
+      "words": 41,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 01"
+    },
+    {
+      "lesson": 2,
+      "words": 46,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 02"
+    },
+    {
+      "lesson": 3,
+      "words": 49,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 03"
+    },
+    {
+      "lesson": 4,
+      "words": 60,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 04"
+    },
+    {
+      "lesson": 5,
+      "words": 61,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 05"
+    },
+    {
+      "lesson": 6,
+      "words": 55,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 06"
+    },
+    {
+      "lesson": 7,
+      "words": 46,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 07"
+    },
+    {
+      "lesson": 8,
+      "words": 60,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 08"
+    },
+    {
+      "lesson": 9,
+      "words": 52,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 09"
+    },
+    {
+      "lesson": 10,
+      "words": 49,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 10"
+    },
+    {
+      "lesson": 11,
+      "words": 61,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 11"
+    },
+    {
+      "lesson": 12,
+      "words": 53,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 12"
+    },
+    {
+      "lesson": 13,
+      "words": 33,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 13"
+    },
+    {
+      "lesson": 14,
+      "words": 46,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 14"
+    },
+    {
+      "lesson": 15,
+      "words": 24,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 15"
+    },
+    {
+      "lesson": 16,
+      "words": 58,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 16"
+    },
+    {
+      "lesson": 17,
+      "words": 35,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 17"
+    },
+    {
+      "lesson": 18,
+      "words": 30,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 18"
+    },
+    {
+      "lesson": 19,
+      "words": 26,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 19"
+    },
+    {
+      "lesson": 20,
+      "words": 22,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 20"
+    },
+    {
+      "lesson": 21,
+      "words": 51,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 21"
+    },
+    {
+      "lesson": 22,
+      "words": 31,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 22"
+    },
+    {
+      "lesson": 23,
+      "words": 28,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 23"
+    },
+    {
+      "lesson": 24,
+      "words": 18,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 24"
+    },
+    {
+      "lesson": 25,
+      "words": 17,
+      "deck_name": "Minna no Nihongo::Part 1 (Уроки 1–25)::Урок 25"
+    },
+    {
+      "lesson": 26,
+      "words": 47,
+      "deck_name": "Minna no Nihongo::Part 2 (Уроки 26–50)::Урок 26"
+    },
+    {
+      "lesson": 27,
+      "words": 44,
+      "deck_name": "Minna no Nihongo::Part 2 (Уроки 26–50)::Урок 27"
+    },
+    {
+      "lesson": 28,
+      "words": 54,
+      "deck_name": "Minna no Nihongo::Part 2 (Уроки 26–50)::Урок 28"
+    },
+    {
+      "lesson": 29,
+      "words": 52,
+      "deck_name": "Minna no Nihongo::Part 2 (Уроки 26–50)::Урок 29"
+    },
+    {
+      "lesson": 30,
+      "words": 48,
+      "deck_name": "Minna no Nihongo::Part 2 (Уроки 26–50)::Урок 30"
+    },
+    {
+      "lesson": 31,
+      "words": 40,
+      "deck_name": "Minna no Nihongo::Part 2 (Уроки 26–50)::Урок 31"
+    },
+    {
+      "lesson": 32,
+      "words": 58,
+      "deck_name": "Minna no Nihongo::Part 2 (Уроки 26–50)::Урок 32"
+    },
+    {
+      "lesson": 33,
+      "words": 50,
+      "deck_name": "Minna no Nihongo::Part 2 (Уроки 26–50)::Урок 33"
+    }
+  ]
+}

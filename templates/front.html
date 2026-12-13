@@ -1,0 +1,26 @@
+<div class="card-root">
+  <div class="top-bar">
+    <span class="lesson-badge">{{Lesson}}</span>
+    <button type="button" class="furigana-btn" onclick="toggleFurigana(this)" aria-label="Переключить фуригану">ふりがな</button>
+  </div>
+
+  <div class="word-section">
+    <div class="word">{{WordFurigana}}</div>
+  </div>
+
+  <div class="sentence-box">
+    <div class="sentence">{{SentenceFurigana}}</div>
+  </div>
+
+  <div class="audio-box">
+    {{Audio}}
+  </div>
+</div>
+
+<script>
+  function toggleFurigana(btn) {
+    var root = document.querySelector('.card');
+    if (!root) return;
+    root.classList.toggle('hide-furigana');
+  }
+</script>
