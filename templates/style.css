@@ -1,15 +1,18 @@
-/* Minna no Nihongo RU — AnkiDroid Light & Dark Theme */
+/* Minna no Nihongo RU — Adaptive AnkiMobile (iOS) & AnkiDroid (Android) Light & Dark Theme */
 
 .card {
-  font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Droid Sans Japanese", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  font-size: 20px;
-  line-height: 1.5;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Hiragino Sans", "Noto Sans JP";
+  font-size: clamp(14px, 3.8vw, 17px);
+  line-height: 1.4;
+  letter-spacing: normal;
   text-align: center;
   color: #000000;
   background-color: #ffffff;
   margin: 0;
-  padding: 16px 14px 28px 14px;
+  padding: clamp(8px, 2.2vw, 16px) clamp(10px, 3vw, 14px) clamp(14px, 3vw, 24px);
   -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 .card-root,
@@ -22,40 +25,43 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 18px;
+  margin-bottom: clamp(8px, 2.2vw, 14px);
 }
 
 .lesson-badge {
   display: inline-block;
-  font-size: 13px;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Hiragino Sans", "Noto Sans JP";
+  font-size: clamp(11px, 3vw, 13px);
   font-weight: 600;
+  letter-spacing: normal;
   color: #000000;
   background-color: #f5f5f5;
   border: 1px solid #cccccc;
   border-radius: 999px;
-  padding: 3px 12px;
+  padding: 2px 10px;
 }
 
 .furigana-btn {
-  font-family: inherit;
-  font-size: 12px;
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Droid Sans Japanese", -apple-system, sans-serif;
+  font-size: clamp(11px, 3vw, 12px);
   font-weight: 600;
   color: #000000;
   background-color: #f5f5f5;
   border: 1px solid #cccccc;
   border-radius: 999px;
-  padding: 4px 12px;
+  padding: 3px 10px;
   cursor: pointer;
 }
 
 .word-section {
-  margin: 10px 0 18px 0;
+  margin: clamp(4px, 1.4vw, 10px) 0 clamp(8px, 2vw, 14px) 0;
 }
 
 .word {
-  font-size: 36px;
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Droid Sans Japanese", -apple-system, sans-serif;
+  font-size: clamp(24px, 6.8vw, 34px);
   font-weight: 700;
-  line-height: 1.8;
+  line-height: 1.65;
   color: #000000;
   word-break: break-word;
 }
@@ -64,68 +70,83 @@
 .translation-box {
   background-color: #f5f5f5;
   border: 1px solid #cccccc;
-  border-radius: 12px;
-  padding: 14px 16px;
-  margin: 12px 0;
+  border-radius: 10px;
+  padding: clamp(8px, 2.4vw, 13px) clamp(10px, 3vw, 15px);
+  margin: clamp(6px, 1.8vw, 11px) 0;
 }
 
 .sentence {
-  font-size: 22px;
-  line-height: 2.0;
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Droid Sans Japanese", -apple-system, sans-serif;
+  font-size: clamp(16px, 4.4vw, 21px);
+  line-height: 1.85;
   color: #000000;
   word-break: break-word;
 }
 
 .audio-box {
-  margin: 14px 0 6px 0;
+  margin: clamp(6px, 1.8vw, 12px) 0 4px 0;
 }
 
 hr#answer {
   border: none;
   border-top: 1px solid #cccccc;
-  margin: 18px auto;
+  margin: clamp(10px, 2.4vw, 16px) auto;
   max-width: 640px;
 }
 
 .meaning {
-  font-size: 24px;
-  font-weight: 700;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Hiragino Sans", "Noto Sans JP";
+  font-size: clamp(16px, 4.5vw, 21px);
+  font-weight: 600;
+  line-height: 1.32;
+  letter-spacing: normal;
   color: #000000;
-  margin: 10px 0 6px 0;
+  margin: 4px 0 4px 0;
+  overflow-wrap: break-word;
 }
 
 .reading {
-  font-size: 17px;
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Droid Sans Japanese", -apple-system, sans-serif;
+  font-size: clamp(13px, 3.6vw, 16px);
+  line-height: 1.35;
   color: #000000;
-  margin-bottom: 12px;
+  margin-bottom: clamp(6px, 1.8vw, 10px);
 }
 
 .translation {
-  font-size: 18px;
-  line-height: 1.5;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Hiragino Sans", "Noto Sans JP";
+  font-size: clamp(14px, 3.9vw, 17px);
+  line-height: 1.4;
+  letter-spacing: normal;
   color: #000000;
+  overflow-wrap: break-word;
 }
 
 .notes {
   display: inline-block;
-  margin-top: 10px;
-  font-size: 14px;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Hiragino Sans", "Noto Sans JP";
+  margin-top: 6px;
+  font-size: clamp(12px, 3.2vw, 14px);
+  line-height: 1.35;
+  letter-spacing: normal;
   color: #000000;
   background-color: #f5f5f5;
   border: 1px solid #cccccc;
   border-radius: 8px;
-  padding: 6px 12px;
+  padding: 4px 10px;
 }
 
 /* Furigana (<ruby> / <rt>) */
 ruby {
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Droid Sans Japanese", -apple-system, sans-serif;
   ruby-align: center;
 }
 
 rt {
-  font-size: 0.48em;
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Droid Sans Japanese", -apple-system, sans-serif;
+  font-size: 0.46em;
   font-weight: 400;
-  line-height: 1.1;
+  line-height: 1.05;
   color: #000000;
   user-select: none;
 }
